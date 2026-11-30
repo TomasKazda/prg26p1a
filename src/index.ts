@@ -1,1 +1,1 @@
-import "./ts02konstrukce";
+import "./ts03operatory";

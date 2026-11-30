@@ -41,3 +41,8 @@ switch (fruit) {
         console.log("Unknown fruit");
 }
 
+//cyklus iterující přes kolekci
+let fruits: Array<string> = ["apple", "banana", "orange"];
+for (let fruit of fruits) {
+    console.log(`Fruit: ${fruit}`);
+}
