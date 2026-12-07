@@ -62,6 +62,8 @@ console.log(a >= b); // Větší nebo rovno
 console.log(a <= b); // Menší nebo rovno
 
 // Logické operátory (pracuje pouze s bool = true/false)
-console.log(a && b); // Logické AND
-console.log(a || b); // Logické OR
-console.log(!a); // Logické NOT
+let c: boolean = true;
+let d: boolean = false;
+console.log(c && d); // Logické AND
+console.log(c || d); // Logické OR
+console.log(!c); // Logické NOT
